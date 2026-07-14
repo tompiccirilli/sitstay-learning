@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+db.sqlite3
+
+# Node (for the frontend, coming later)
+node_modules/
+.next/
+out/
+
+# Env / secrets
+.env
+.env.local
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
