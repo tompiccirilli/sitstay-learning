@@ -20,3 +20,19 @@ export async function getListings(): Promise<Listing[]> {
 
   return res.json();
 }
+
+export async function getListing(id: string): Promise<Listing | null> {
+  const res = await fetch(`${API_URL}/api/listings/${id}/`, {
+    cache: "no-store",
+  });
+
+  if (res.status === 404) {
+    return null;
+  }
+
+  if (!res.ok) {
+    throw new Error(`Failed to fetch listing ${id}: ${res.status}`);
+  }
+
+  return res.json();
+}
